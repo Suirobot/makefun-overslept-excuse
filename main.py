@@ -1,6 +1,9 @@
 import os
 
-ENTRY = "Sorry, I asked my alarm for five more minutes and somehow slept for three hours."
+ENTRY = (
+    "Sorry, boss: my alarm rang at 7, I asked for five more minutes, "
+    "and my brain converted them into dog years."
+)
 
 
 def main() -> None:
